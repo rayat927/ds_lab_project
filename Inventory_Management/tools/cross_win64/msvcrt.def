@@ -1,0 +1,25 @@
+LIBRARY msvcrt.dll
+EXPORTS
+  fopen
+  fclose
+  ferror
+  fprintf
+  fputc
+  remove
+  fgets
+  malloc
+  calloc
+  free
+  strtol
+  strlen
+  memset
+  memcpy
+  strcpy
+  strchr
+  strrchr
+  strcmp
+  isspace
+  isdigit
+  _errno
+  _vsnprintf
+  _vscprintf

@@ -1,0 +1,7 @@
+INVENTORY MANAGEMENT SYSTEM - C ONLY
+1. Extract the entire ZIP.
+2. Open Inventory.cbp in Code::Blocks with MinGW GCC installed.
+3. Press F9 (Build and run). No manual linker setup needed.
+Alternative: double-click Inventory.exe on 64-bit Windows.
+Console version: open InventoryConsole.cbp and press F9.
+Read docs/Inventory_Bangla_Explanation.pdf for detailed explanations.

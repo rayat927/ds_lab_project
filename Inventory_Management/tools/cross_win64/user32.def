@@ -1,0 +1,20 @@
+LIBRARY user32.dll
+EXPORTS
+  CreateWindowExA
+  SendMessageA
+  SetWindowTextA
+  GetWindowTextA
+  MessageBeep
+  MessageBoxA
+  DestroyWindow
+  PostQuitMessage
+  DefWindowProcA
+  LoadCursorA
+  RegisterClassA
+  AdjustWindowRect
+  ShowWindow
+  UpdateWindow
+  GetMessageA
+  IsDialogMessageA
+  TranslateMessage
+  DispatchMessageA

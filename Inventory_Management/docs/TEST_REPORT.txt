@@ -1,0 +1,28 @@
+PASS: 849 checks
+
+Console smoke test output:
+
+1. Catalog  2. Search  3. Add  4. Stock in  5. Stock out  6. Undo  7. History  0. Save and exit
+Choice: 101 | USB Cable | 30
+102 | Keyboard | 15
+103 | Mouse | 8
+132 | Monitor | 4 [LOW]
+
+1. Catalog  2. Search  3. Add  4. Stock in  5. Stock out  6. Undo  7. History  0. Save and exit
+Choice: ID: USB Cable: 30 units
+
+1. Catalog  2. Search  3. Add  4. Stock in  5. Stock out  6. Undo  7. History  0. Save and exit
+Choice: ID: Amount: Success.
+
+1. Catalog  2. Search  3. Add  4. Stock in  5. Stock out  6. Undo  7. History  0. Save and exit
+Choice: ID: Amount: Success.
+
+1. Catalog  2. Search  3. Add  4. Stock in  5. Stock out  6. Undo  7. History  0. Save and exit
+Choice: Success.
+
+1. Catalog  2. Search  3. Add  4. Stock in  5. Stock out  6. Undo  7. History  0. Save and exit
+Choice: #101: 30 -> 35
+
+1. Catalog  2. Search  3. Add  4. Stock in  5. Stock out  6. Undo  7. History  0. Save and exit
+Choice: 
+Win64 executable: cross-built, PE32+ GUI. No live Windows/Code::Blocks runtime test.

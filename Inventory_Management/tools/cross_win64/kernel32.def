@@ -1,0 +1,8 @@
+LIBRARY kernel32.dll
+EXPORTS
+  GetModuleHandleA
+  GetModuleFileNameA
+  GetFileAttributesA
+  GetLastError
+  MoveFileExA
+  ExitProcess
