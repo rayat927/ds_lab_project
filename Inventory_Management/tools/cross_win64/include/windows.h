@@ -120,4 +120,43 @@ IMPORT BOOL WINAPI GetMessageA(MSG*,HWND,UINT,UINT);
 IMPORT BOOL WINAPI IsDialogMessageA(HWND,MSG*);
 IMPORT BOOL WINAPI TranslateMessage(const MSG*);
 IMPORT LRESULT WINAPI DispatchMessageA(const MSG*);
+/* Additional native GDI declarations used by the dashboard. */
+typedef HANDLE HDC;
+typedef DWORD COLORREF;
+#define RGB(r,g,b) ((COLORREF)(((BYTE)(r))|((DWORD)((BYTE)(g))<<8)|((DWORD)((BYTE)(b))<<16)))
+#define WS_BORDER 0x00800000L
+#define BS_OWNERDRAW 0x0000000BL
+#define LBS_OWNERDRAWFIXED 0x0010
+#define LBS_HASSTRINGS 0x0040
+#define LB_SETITEMHEIGHT 0x01A0
+#define WM_ERASEBKGND 0x0014
+#define WM_DRAWITEM 0x002B
+#define WM_MEASUREITEM 0x002C
+#define WM_CTLCOLOREDIT 0x0133
+#define WM_CTLCOLORLISTBOX 0x0134
+#define WM_CTLCOLORSTATIC 0x0138
+#define ODT_LISTBOX 2
+#define ODT_BUTTON 4
+#define ODS_SELECTED 0x0001
+#define ODS_FOCUS 0x0010
+#define TRANSPARENT 1
+#define DT_LEFT 0
+#define DT_CENTER 1
+#define DT_VCENTER 4
+#define DT_SINGLELINE 0x0020
+#define DT_NOPREFIX 0x0800
+#define DT_END_ELLIPSIS 0x8000
+typedef struct {UINT CtlType,CtlID,itemID,itemWidth,itemHeight; unsigned long long itemData;} MEASUREITEMSTRUCT;
+typedef struct {UINT CtlType,CtlID,itemID,itemAction,itemState; HWND hwndItem; HDC hDC; RECT rcItem; unsigned long long itemData;} DRAWITEMSTRUCT;
+IMPORT HBRUSH WINAPI CreateSolidBrush(COLORREF);
+IMPORT HGDIOBJ WINAPI SelectObject(HDC,HGDIOBJ);
+IMPORT COLORREF WINAPI SetTextColor(HDC,COLORREF);
+IMPORT COLORREF WINAPI SetBkColor(HDC,COLORREF);
+IMPORT int WINAPI SetBkMode(HDC,int);
+IMPORT int WINAPI FillRect(HDC,const RECT*,HBRUSH);
+IMPORT int WINAPI FrameRect(HDC,const RECT*,HBRUSH);
+IMPORT BOOL WINAPI GetClientRect(HWND,RECT*);
+IMPORT int WINAPI DrawTextA(HDC,LPCSTR,int,RECT*,UINT);
+IMPORT BOOL WINAPI DrawFocusRect(HDC,const RECT*);
+IMPORT BOOL WINAPI InvalidateRect(HWND,const RECT*,BOOL);
 #endif

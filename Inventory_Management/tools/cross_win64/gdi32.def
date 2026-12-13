@@ -2,3 +2,8 @@ LIBRARY gdi32.dll
 EXPORTS
   CreateFontA
   DeleteObject
+  CreateSolidBrush
+  SelectObject
+  SetTextColor
+  SetBkColor
+  SetBkMode

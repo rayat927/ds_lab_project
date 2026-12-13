@@ -18,3 +18,9 @@ EXPORTS
   IsDialogMessageA
   TranslateMessage
   DispatchMessageA
+  FillRect
+  FrameRect
+  GetClientRect
+  DrawTextA
+  DrawFocusRect
+  InvalidateRect

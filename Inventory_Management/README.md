@@ -17,3 +17,6 @@ Open `Inventory.cbp` in Code::Blocks with MinGW GCC, then press F9. Alternativel
 
 ## Verification
 Linux GCC sanitizer tests and a console smoke test were executed. Windows x64 executable cross-built with Clang/LLD and PE format checked. Windows GUI and Code::Blocks IDE not runtime-tested here. Use normal Windows GCC build scripts if desired.
+
+## Desktop UI refresh
+The desktop now uses a native C/Win32 dashboard with three live stock metrics, a custom-drawn BST catalog, distinct stock actions, product creation and a recent-change panel. No new libraries or build options are required. The GUI saves to the same inventory.txt location and retains the original engine and console application. The fixed-size window is designed for a 960 x 656 client area. The original Bangla manual predates this layout; its GUI illustrations and windows_app.c line numbers are no longer current. See docs/UI_GUIDE.md for the new interface and code map.
